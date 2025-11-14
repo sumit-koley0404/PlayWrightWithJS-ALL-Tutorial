@@ -1,6 +1,6 @@
-<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="12.277318000000001">
-<testsuite name="Handleframes.spec.js" timestamp="2025-11-13T17:43:03.624Z" hostname="chromium" tests="1" failures="0" skipped="0" time="9.844" errors="0">
-<testcase name="Nested frame" classname="Handleframes.spec.js" time="9.844">
+<testsuites id="" name="" tests="1" failures="0" skipped="0" errors="0" time="12.153125">
+<testsuite name="datePicker.spec.js" timestamp="2025-11-14T13:56:15.535Z" hostname="chromium" tests="1" failures="0" skipped="0" time="9.573" errors="0">
+<testcase name="Date Picker Test Dynamic - Simplified" classname="datePicker.spec.js" time="9.573">
 </testcase>
 </testsuite>
 </testsuites>

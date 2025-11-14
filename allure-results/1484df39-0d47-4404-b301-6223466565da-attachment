@@ -1,0 +1,478 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Date Picker Test Dynamic
+- Location: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\datePicker.spec.js:9:1
+
+# Error details
+
+```
+Error: locator.textContent: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('.ui-datepicker-month')
+
+    at F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\datePicker.spec.js:15:73
+```
+
+# Page snapshot
+
+```yaml
+- banner:
+  - heading "Automation Testing Practice" [level=1]
+  - paragraph: For Selenium, Cypress & Playwright
+- list:
+  - listitem:
+    - link "Home"
+  - listitem:
+    - link "Udemy Courses"
+  - listitem:
+    - link "Online Trainings"
+  - listitem:
+    - link "Blog"
+  - listitem:
+    - link "PlaywrightPractice"
+- heading "GUI Elements" [level=3]:
+  - link "GUI Elements"
+- text: "Name:"
+- textbox "Enter Name"
+- text: "Email:"
+- textbox "Enter EMail"
+- text: "Phone:"
+- textbox "Enter Phone"
+- text: "Address:"
+- textbox "Address:"
+- text: "Gender:"
+- radio "Male"
+- text: Male
+- radio "Female"
+- text: "Female Days:"
+- checkbox "Sunday"
+- text: Sunday
+- checkbox "Monday"
+- text: Monday
+- checkbox "Tuesday"
+- text: Tuesday
+- checkbox "Wednesday"
+- text: Wednesday
+- checkbox "Thursday"
+- text: Thursday
+- checkbox "Friday"
+- text: Friday
+- checkbox "Saturday"
+- text: "Saturday Country:"
+- combobox "Country:":
+  - option "United States" [selected]
+  - option "Canada"
+  - option "United Kingdom"
+  - option "Germany"
+  - option "France"
+  - option "Australia"
+  - option "Japan"
+  - option "China"
+  - option "Brazil"
+  - option "India"
+- text: "Colors:"
+- listbox "Colors:":
+  - option "Red"
+  - option "Blue"
+  - option "Green"
+  - option "Yellow"
+  - option "Red"
+  - option "White"
+  - option "Green"
+- text: "Sorted List:"
+- listbox "Sorted List:":
+  - option "Cat"
+  - option "Cheetah"
+  - option "Deer"
+  - option "Dog"
+  - option "Elephant"
+  - option "Fox"
+  - option "Giraffe"
+  - option "Lion"
+  - option "Rabbit"
+  - option "Zebra"
+- paragraph:
+  - text: "Date Picker 1 (mm/dd/yyyy):"
+  - textbox
+- paragraph:
+  - text: "Date Picker 2 (dd/mm/yyyy) :"
+  - textbox
+- text: "Date Picker 3: (Select a Date Range)"
+- textbox
+- text: to
+- textbox
+- button "Submit"
+- link "Home"
+- text: "Subscribe to:"
+- link "Comments (Atom)"
+- heading "Upload Files" [level=2]
+- textbox
+- button "Upload Single File"
+- paragraph
+- textbox
+- button "Upload Multiple Files"
+- paragraph
+- heading "Static Web Table" [level=2]
+- table:
+  - rowgroup:
+    - row "BookName Author Subject Price":
+      - cell "BookName"
+      - cell "Author"
+      - cell "Subject"
+      - cell "Price"
+    - row "Learn Selenium Amit Selenium 300":
+      - cell "Learn Selenium"
+      - cell "Amit"
+      - cell "Selenium"
+      - cell "300"
+    - row "Learn Java Mukesh Java 500":
+      - cell "Learn Java"
+      - cell "Mukesh"
+      - cell "Java"
+      - cell "500"
+    - row "Learn JS Animesh Javascript 300":
+      - cell "Learn JS"
+      - cell "Animesh"
+      - cell "Javascript"
+      - cell "300"
+    - row "Master In Selenium Mukesh Selenium 3000":
+      - cell "Master In Selenium"
+      - cell "Mukesh"
+      - cell "Selenium"
+      - cell "3000"
+    - row "Master In Java Amod JAVA 2000":
+      - cell "Master In Java"
+      - cell "Amod"
+      - cell "JAVA"
+      - cell "2000"
+    - row "Master In JS Amit Javascript 1000":
+      - cell "Master In JS"
+      - cell "Amit"
+      - cell "Javascript"
+      - cell "1000"
+- heading "Dynamic Web Table" [level=2]
+- table:
+  - rowgroup:
+    - row "Name Disk (MB/s) Network (Mbps) CPU (%) Memory (MB)":
+      - cell "Name"
+      - cell "Disk (MB/s)"
+      - cell "Network (Mbps)"
+      - cell "CPU (%)"
+      - cell "Memory (MB)"
+  - rowgroup:
+    - row "Internet Explorer 0.84 MB/s 1.5 Mbps 5.2% 84.3 MB":
+      - cell "Internet Explorer"
+      - cell "0.84 MB/s"
+      - cell "1.5 Mbps"
+      - cell "5.2%"
+      - cell "84.3 MB"
+    - row "System 0.34 MB/s 0.6 Mbps 3.5% 34.4 MB":
+      - cell "System"
+      - cell "0.34 MB/s"
+      - cell "0.6 Mbps"
+      - cell "3.5%"
+      - cell "34.4 MB"
+    - row "Firefox 0.05 MB/s 7.8 Mbps 2.3% 89.4 MB":
+      - cell "Firefox"
+      - cell "0.05 MB/s"
+      - cell "7.8 Mbps"
+      - cell "2.3%"
+      - cell "89.4 MB"
+    - row "Chrome 0.15 MB/s 7.8 Mbps 7.0% 53.1 MB":
+      - cell "Chrome"
+      - cell "0.15 MB/s"
+      - cell "7.8 Mbps"
+      - cell "7.0%"
+      - cell "53.1 MB"
+- paragraph:
+  - text: "CPU load of Chrome process:"
+  - strong: 7.0%
+- paragraph:
+  - text: "Memory Size of Firefox process:"
+  - strong: 89.4 MB
+- paragraph:
+  - text: "Network speed of Chrome process:"
+  - strong: 7.8 Mbps
+- paragraph:
+  - text: "Disk space of Firefox process:"
+  - strong: 0.05 MB/s
+- heading "Pagination Web Table" [level=2]
+- table:
+  - rowgroup:
+    - row "ID Name Price Select":
+      - cell "ID"
+      - cell "Name"
+      - cell "Price"
+      - cell "Select"
+  - rowgroup:
+    - row "1 Smartphone $10.99":
+      - cell "1"
+      - cell "Smartphone"
+      - cell "$10.99"
+      - cell:
+        - checkbox
+    - row "2 Laptop $19.99":
+      - cell "2"
+      - cell "Laptop"
+      - cell "$19.99"
+      - cell:
+        - checkbox
+    - row "3 Tablet $5.99":
+      - cell "3"
+      - cell "Tablet"
+      - cell "$5.99"
+      - cell:
+        - checkbox
+    - row "4 Smartwatch $7.99":
+      - cell "4"
+      - cell "Smartwatch"
+      - cell "$7.99"
+      - cell:
+        - checkbox
+    - row "5 Wireless Earbuds $8.99":
+      - cell "5"
+      - cell "Wireless Earbuds"
+      - cell "$8.99"
+      - cell:
+        - checkbox
+- list:
+  - listitem:
+    - link "1"
+  - listitem:
+    - link "2"
+  - listitem:
+    - link "3"
+  - listitem:
+    - link "4"
+- complementary
+- complementary:
+  - heading "Tabs" [level=2]
+  - link:
+    - img
+  - textbox
+  - button "Submit"
+  - heading "Dynamic Button" [level=2]
+  - button "START"
+  - heading "Alerts & Popups" [level=2]
+  - button "Simple Alert"
+  - button "Confirmation Alert"
+  - button "Prompt Alert"
+  - paragraph
+  - button "New Tab"
+  - button "Popup Windows"
+  - heading "Mouse Hover" [level=2]
+  - paragraph: Move the mouse over the button to open the dropdown menu.
+  - button "Point Me"
+  - heading "Double Click" [level=2]
+  - text: "Field1:"
+  - textbox: Hello World!
+  - text: "Field2:"
+  - textbox
+  - button "Copy Text"
+  - paragraph: Double click on button, the text from Field1 will be copied into Field2.
+  - heading "Drag and Drop" [level=2]
+  - paragraph: Drag me to my target
+  - paragraph: Drop here
+  - heading "Slider" [level=2]
+  - paragraph:
+    - text: "Price range:"
+    - textbox "Price range:": $75 - $300
+  - heading "SVG Elements" [level=2]
+  - img
+  - img
+  - img
+  - heading "Scrolling DropDown" [level=2]
+  - textbox "Select an item"
+  - heading "Labels And Links" [level=2]
+  - heading "Mobile Labels" [level=4]
+  - text: Samsung Real Me Moto
+  - heading "Laptop Links" [level=4]
+  - link "Apple"
+  - link "Lenovo"
+  - link "Dell"
+  - heading "Broken Links" [level=4]
+  - link "Errorcode 400"
+  - link "Errorcode 401"
+  - link "Errorcode 403"
+  - link "Errorcode 404"
+  - link "Errorcode 408"
+  - link "Errorcode 500"
+  - link "Errorcode 502"
+  - link "Errorcode 503"
+  - heading "Visitors" [level=2]
+  - img "A chart."
+  - table:
+    - rowgroup:
+      - row:
+        - cell
+        - cell
+    - rowgroup:
+      - row "0 46":
+        - cell "0"
+        - cell "46"
+      - row "1 38":
+        - cell "1"
+        - cell "38"
+      - row "2 30":
+        - cell "2"
+        - cell "30"
+      - row "3 26":
+        - cell "3"
+        - cell "26"
+      - row "4 31":
+        - cell "4"
+        - cell "31"
+      - row "5 31":
+        - cell "5"
+        - cell "31"
+      - row "6 35":
+        - cell "6"
+        - cell "35"
+      - row "7 37":
+        - cell "7"
+        - cell "37"
+      - row "8 37":
+        - cell "8"
+        - cell "37"
+      - row "9 33":
+        - cell "9"
+        - cell "33"
+      - row "10 30":
+        - cell "10"
+        - cell "30"
+      - row "11 37":
+        - cell "11"
+        - cell "37"
+      - row "12 40":
+        - cell "12"
+        - cell "40"
+      - row "13 48":
+        - cell "13"
+        - cell "48"
+      - row "14 77":
+        - cell "14"
+        - cell "77"
+      - row "15 100":
+        - cell "15"
+        - cell "100"
+      - row "16 32":
+        - cell "16"
+        - cell "32"
+      - row "17 31":
+        - cell "17"
+        - cell "31"
+      - row "18 44":
+        - cell "18"
+        - cell "44"
+      - row "19 41":
+        - cell "19"
+        - cell "41"
+      - row "20 39":
+        - cell "20"
+        - cell "39"
+      - row "21 36":
+        - cell "21"
+        - cell "36"
+      - row "22 30":
+        - cell "22"
+        - cell "30"
+      - row "23 22":
+        - cell "23"
+        - cell "22"
+      - row "24 21":
+        - cell "24"
+        - cell "21"
+      - row "25 55":
+        - cell "25"
+        - cell "55"
+      - row "26 45":
+        - cell "26"
+        - cell "45"
+      - row "27 34":
+        - cell "27"
+        - cell "34"
+      - row "28 34":
+        - cell "28"
+        - cell "34"
+      - row "29 22":
+        - cell "29"
+        - cell "22"
+  - text: 5,416,957
+- contentinfo:
+  - table:
+    - rowgroup:
+      - row "Form Section 1 This is a paragraph in Section 1. Submit Section 2 This is a paragraph in Section 2. Submit Section 3 This is a paragraph in Section 3. Submit Footer Links Home Hidden Elements & AJAX Download Files ShadowDOM Mobiles Laptops Blog Youtube":
+        - cell "Form Section 1 This is a paragraph in Section 1. Submit Section 2 This is a paragraph in Section 2. Submit Section 3 This is a paragraph in Section 3. Submit Footer Links Home Hidden Elements & AJAX Download Files":
+          - heading "Form" [level=2]
+          - heading "Section 1" [level=4]
+          - paragraph: This is a paragraph in Section 1.
+          - textbox
+          - button "Submit"
+          - heading "Section 2" [level=4]
+          - paragraph: This is a paragraph in Section 2.
+          - textbox
+          - button "Submit"
+          - heading "Section 3" [level=4]
+          - paragraph: This is a paragraph in Section 3.
+          - textbox
+          - button "Submit"
+          - heading "Footer Links" [level=2]
+          - list:
+            - listitem:
+              - link "Home"
+            - listitem:
+              - link "Hidden Elements & AJAX"
+            - listitem:
+              - link "Download Files"
+        - cell "ShadowDOM Mobiles Laptops Blog Youtube":
+          - heading "ShadowDOM" [level=2]
+          - text: Mobiles Laptops
+          - link "Blog"
+          - textbox
+          - checkbox
+          - textbox
+          - link "Youtube"
+  - text: Theme images by
+  - link "merrymoonmary"
+  - text: . Powered by
+  - link "Blogger"
+  - text: .
+```
+
+# Test source
+
+```ts
+   1 | const{test,expect} = require('@playwright/test');
+   2 |
+   3 | test('Date Picker Test Hard coded',async({page})=>{
+   4 |     await page.goto("https://testautomationpractice.blogspot.com/");
+   5 |     await page.fill("//input[@id='datepicker']", "12/25/2023");
+   6 |     await page.waitForTimeout(4000);
+   7 | })
+   8 |
+   9 | test('Date Picker Test Dynamic',async({page})=>{
+  10 |     await page.goto("https://testautomationpractice.blogspot.com/");
+  11 |     const month = "December";
+  12 |     const year = "2025";
+  13 |
+  14 |     while(true){
+> 15 |         const currentMonth = await page.locator(".ui-datepicker-month").textContent();
+     |                                                                         ^ Error: locator.textContent: Test timeout of 30000ms exceeded.
+  16 |         const currentYear = await page.locator(".ui-datepicker-year").textContent();
+  17 |
+  18 |         if(currentMonth === month && currentYear === year){
+  19 |             break;
+  20 |         }
+  21 |         else{
+  22 |             await page.click(".ui-icon-circle-triangle-e");
+  23 |     }
+  24 |
+  25 |     await page.waitForTimeout(2000);
+  26 | }})
+```
