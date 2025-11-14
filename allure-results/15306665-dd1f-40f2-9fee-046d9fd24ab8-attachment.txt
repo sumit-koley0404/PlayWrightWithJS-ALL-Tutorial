@@ -1,0 +1,110 @@
+https://rahulshettyacademy.com/api/ecom/auth/login {
+  'sec-ch-ua-platform': '"Windows"',
+  referer: 'https://rahulshettyacademy.com/client/',
+  'accept-language': 'en-US',
+  'sec-ch-ua': '"Not:A-Brand";v="24", "Chromium";v="134"',
+  'sec-ch-ua-mobile': '?0',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.35 Safari/537.36',
+  accept: 'application/json, text/plain, */*',
+  'content-type': 'application/json'
+} POST
+https://rahulshettyacademy.com/api/ecom/auth/login 200
+https://rahulshettyacademy.com/api/ecom/product/get-all-products {
+  'sec-ch-ua-platform': '"Windows"',
+  authorization: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NjZlNTkwN2FlMmFmZDRjMGIwMDBlY2QiLCJ1c2VyRW1haWwiOiJzdW1pdGtvbGV5NzI3QGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjkwMzgxNzkyOTYsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NjMxMzEzNDUsImV4cCI6MTc5NDY4ODk0NX0.taMnMr53K9lyA54QkOgvfVL7JyXe0F0_xLBYqET5jzk',
+  referer: 'https://rahulshettyacademy.com/client/',
+  'accept-language': 'en-US',
+  'sec-ch-ua': '"Not:A-Brand";v="24", "Chromium";v="134"',
+  'sec-ch-ua-mobile': '?0',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.35 Safari/537.36',
+  accept: 'application/json, text/plain, */*',
+  'content-type': 'application/json'
+} POST
+https://rahulshettyacademy.com/api/ecom/user/get-cart-count/666e5907ae2afd4c0b000ecd {
+  'sec-ch-ua-platform': '"Windows"',
+  authorization: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NjZlNTkwN2FlMmFmZDRjMGIwMDBlY2QiLCJ1c2VyRW1haWwiOiJzdW1pdGtvbGV5NzI3QGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjkwMzgxNzkyOTYsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NjMxMzEzNDUsImV4cCI6MTc5NDY4ODk0NX0.taMnMr53K9lyA54QkOgvfVL7JyXe0F0_xLBYqET5jzk',
+  referer: 'https://rahulshettyacademy.com/client/',
+  'accept-language': 'en-US',
+  'sec-ch-ua': '"Not:A-Brand";v="24", "Chromium";v="134"',
+  'sec-ch-ua-mobile': '?0',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.35 Safari/537.36',
+  accept: 'application/json, text/plain, */*'
+} GET
+https://rahulshettyacademy.com/api/ecom/user/get-cart-count/666e5907ae2afd4c0b000ecd {
+  'sec-ch-ua-platform': '"Windows"',
+  authorization: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NjZlNTkwN2FlMmFmZDRjMGIwMDBlY2QiLCJ1c2VyRW1haWwiOiJzdW1pdGtvbGV5NzI3QGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjkwMzgxNzkyOTYsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NjMxMzEzNDUsImV4cCI6MTc5NDY4ODk0NX0.taMnMr53K9lyA54QkOgvfVL7JyXe0F0_xLBYqET5jzk',
+  referer: 'https://rahulshettyacademy.com/client/',
+  'accept-language': 'en-US',
+  'sec-ch-ua': '"Not:A-Brand";v="24", "Chromium";v="134"',
+  'sec-ch-ua-mobile': '?0',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.35 Safari/537.36',
+  accept: 'application/json, text/plain, */*'
+} GET
+https://rahulshettyacademy.com/api/ecom/user/get-cart-count/666e5907ae2afd4c0b000ecd 200
+https://rahulshettyacademy.com/api/ecom/product/get-all-products 200
+https://rahulshettyacademy.com/api/ecom/user/get-cart-count/666e5907ae2afd4c0b000ecd {
+  'sec-ch-ua-platform': '"Windows"',
+  authorization: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NjZlNTkwN2FlMmFmZDRjMGIwMDBlY2QiLCJ1c2VyRW1haWwiOiJzdW1pdGtvbGV5NzI3QGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjkwMzgxNzkyOTYsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NjMxMzEzNDUsImV4cCI6MTc5NDY4ODk0NX0.taMnMr53K9lyA54QkOgvfVL7JyXe0F0_xLBYqET5jzk',
+  referer: 'https://rahulshettyacademy.com/client/',
+  'accept-language': 'en-US',
+  'sec-ch-ua': '"Not:A-Brand";v="24", "Chromium";v="134"',
+  'sec-ch-ua-mobile': '?0',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.35 Safari/537.36',
+  accept: 'application/json, text/plain, */*'
+} GET
+https://rahulshettyacademy.com/api/ecom/user/get-cart-count/666e5907ae2afd4c0b000ecd {
+  'sec-ch-ua-platform': '"Windows"',
+  authorization: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NjZlNTkwN2FlMmFmZDRjMGIwMDBlY2QiLCJ1c2VyRW1haWwiOiJzdW1pdGtvbGV5NzI3QGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjkwMzgxNzkyOTYsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NjMxMzEzNDUsImV4cCI6MTc5NDY4ODk0NX0.taMnMr53K9lyA54QkOgvfVL7JyXe0F0_xLBYqET5jzk',
+  referer: 'https://rahulshettyacademy.com/client/',
+  'accept-language': 'en-US',
+  'sec-ch-ua': '"Not:A-Brand";v="24", "Chromium";v="134"',
+  'sec-ch-ua-mobile': '?0',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.35 Safari/537.36',
+  accept: 'application/json, text/plain, */*'
+} GET
+https://rahulshettyacademy.com/api/ecom/user/get-cart-count/666e5907ae2afd4c0b000ecd {
+  'sec-ch-ua-platform': '"Windows"',
+  authorization: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJfaWQiOiI2NjZlNTkwN2FlMmFmZDRjMGIwMDBlY2QiLCJ1c2VyRW1haWwiOiJzdW1pdGtvbGV5NzI3QGdtYWlsLmNvbSIsInVzZXJNb2JpbGUiOjkwMzgxNzkyOTYsInVzZXJSb2xlIjoiY3VzdG9tZXIiLCJpYXQiOjE3NjMxMzEzNDUsImV4cCI6MTc5NDY4ODk0NX0.taMnMr53K9lyA54QkOgvfVL7JyXe0F0_xLBYqET5jzk',
+  referer: 'https://rahulshettyacademy.com/client/',
+  'accept-language': 'en-US',
+  'sec-ch-ua': '"Not:A-Brand";v="24", "Chromium";v="134"',
+  'sec-ch-ua-mobile': '?0',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.35 Safari/537.36',
+  accept: 'application/json, text/plain, */*'
+} GET
+https://rahulshettyacademy.com/api/ecom/uploads/productImage_1650649434146.jpeg {
+  'sec-ch-ua-platform': '"Windows"',
+  referer: 'https://rahulshettyacademy.com/client/',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.35 Safari/537.36',
+  'sec-ch-ua': '"Not:A-Brand";v="24", "Chromium";v="134"',
+  'accept-language': 'en-US',
+  'sec-ch-ua-mobile': '?0'
+} GET
+https://rahulshettyacademy.com/api/ecom/uploads/productImage_1650649488046.jpg {
+  'sec-ch-ua-platform': '"Windows"',
+  referer: 'https://rahulshettyacademy.com/client/',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.35 Safari/537.36',
+  'sec-ch-ua': '"Not:A-Brand";v="24", "Chromium";v="134"',
+  'accept-language': 'en-US',
+  'sec-ch-ua-mobile': '?0'
+} GET
+https://rahulshettyacademy.com/api/ecom/uploads/productImage_1650649561326.jpg {
+  'sec-ch-ua-platform': '"Windows"',
+  referer: 'https://rahulshettyacademy.com/client/',
+  'user-agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.6998.35 Safari/537.36',
+  'sec-ch-ua': '"Not:A-Brand";v="24", "Chromium";v="134"',
+  'accept-language': 'en-US',
+  'sec-ch-ua-mobile': '?0'
+} GET
+https://rahulshettyacademy.com/api/ecom/user/get-cart-count/666e5907ae2afd4c0b000ecd 200
+https://rahulshettyacademy.com/api/ecom/user/get-cart-count/666e5907ae2afd4c0b000ecd 200
+https://rahulshettyacademy.com/api/ecom/uploads/productImage_1650649434146.jpeg 200
+https://rahulshettyacademy.com/api/ecom/uploads/productImage_1650649488046.jpg 200
+https://rahulshettyacademy.com/api/ecom/uploads/productImage_1650649561326.jpg 200
+https://rahulshettyacademy.com/api/ecom/user/get-cart-count/666e5907ae2afd4c0b000ecd 200
+https://rahulshettyacademy.com/api/ecom/user/get-cart-count/666e5907ae2afd4c0b000ecd 200
+[
+  'ZARA COAT 3$ 11500 View Add To Cart',
+  'ADIDAS ORIGINAL$ 11500 View Add To Cart',
+  'iphone 13 pro$ 55000 View Add To Cart'
+]

@@ -1,0 +1,30 @@
+URL: https://testautomationpractice.blogspot.com/ --> Status: 200
+URL: https://cdn.jsdelivr.net/npm/@popperjs/core@2.5.4/dist/umd/popper.min.js --> Status: 200
+URL: https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css --> Status: 200
+URL: https://www.blogger.com/static/v1/widgets/4128112664-css_bundle_v2.css --> Status: 200
+URL: https://ajax.googleapis.com/ajax/libs/jqueryui/1.8/themes/base/jquery-ui.css --> Status: 200
+URL: https://resources.blogblog.com/img/widgets/icon_wikipedia_w.png --> Status: 200
+URL: https://www.blogger.com/static/v1/widgets/1601900224-widgets.js --> Status: 200
+URL: https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js --> Status: 200
+URL: https://ajax.googleapis.com/ajax/libs/jquery/1.6/jquery.min.js --> Status: 200
+URL: https://ajax.googleapis.com/ajax/libs/jqueryui/1.8/jquery-ui.min.js --> Status: 200
+URL: https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVI.woff2 --> Status: 200
+URL: https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw5aXo.woff2 --> Status: 200
+URL: https://www.blogger.com/dyn-css/authorization.css?targetBlogID=9072944740981009346&zx=1282878f-d97d-4d5e-8380-9c16fbf1c297 --> Status: 200
+URL: https://code.jquery.com/ui/1.13.2/themes/base/jquery-ui.css --> Status: 200
+URL: https://code.jquery.com/jquery-3.5.1.slim.min.js --> Status: 200
+URL: https://code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css --> Status: 200
+URL: https://code.jquery.com/ui/1.14.0/themes/base/jquery-ui.css --> Status: 200
+URL: https://code.jquery.com/jquery-3.6.0.js --> Status: 200
+URL: https://code.jquery.com/ui/1.13.2/jquery-ui.js --> Status: 200
+URL: https://code.jquery.com/ui/1.14.0/jquery-ui.js --> Status: 200
+URL: https://code.jquery.com/ui/1.12.1/jquery-ui.js --> Status: 200
+URL: https://code.jquery.com/jquery-1.12.4.js --> Status: 200
+URL: https://code.jquery.com/jquery-3.7.1.js --> Status: 200
+URL: https://www.gstatic.com/charts/loader.js --> Status: 200
+URL: https://www.blogger.com/dyn-css/authorization.css?targetBlogID=9072944740981009346&zx=1282878f-d97d-4d5e-8380-9c16fbf1c297 --> Status: 200
+URL: https://www.blogger.com/img/widgets/icon_wikipedia_search.png --> Status: 200
+URL: https://themes.googleusercontent.com/image?id=1SBilrALlXIPLRAelrnhYjgFyYa09ZeL8cdktIYuaRwQ3kEvcEX-Xz1NjKkrLjtsPxmc7&options=w1600 --> Status: 200
+
+❌ Broken Links Found:
+[]

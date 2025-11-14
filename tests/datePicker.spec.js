@@ -41,6 +41,8 @@ test('Date Picker Test Dynamic',async({page})=>{
 
 test.only('Date Picker Test Dynamic - Simplified',async({page})=>{
     await page.goto("https://testautomationpractice.blogspot.com/");
+    page.route("**/*.{png,jpg,jpeg}",route=>route.abort());
+    page.route("**/*.css",route=>route.abort());
     //initialize month, year, date
     const month = "December";
     const year = "2025";
