@@ -1,0 +1,63 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Create User
+- Location: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\APITest.spec.js:11:1
+
+# Error details
+
+```
+Error: expect(received).toBe(expected) // Object.is equality
+
+Expected: 201
+Received: 401
+    at F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\APITest.spec.js:22:31
+```
+
+# Test source
+
+```ts
+   1 | const {test,expect}=require('@playwright/test');
+   2 | let userId;
+   3 |
+   4 |
+   5 | test("Get Users",async({request})=>{
+   6 |     const response = await request.get('https://reqres.in/api/users?page=2');
+   7 |      console.log(await response.json());
+   8 |      expect(response.status()).toBe(200);   
+   9 | })
+  10 |
+  11 | test("Create User",async({request})=>{
+  12 |
+  13 |    const response =  await request.post("https://reqres.in/api/users",
+  14 |     {
+  15 |         data:{"name":"sumit","job":"QA"
+  16 |         },
+  17 |         headers:{"Accept":"application/json"
+  18 |         }
+  19 |     }
+  20 |    );
+  21 |    console.log(await response.json());
+> 22 |    expect (response.status()).toBe(201);
+     |                               ^ Error: expect(received).toBe(expected) // Object.is equality
+  23 |    let res = await response.json();
+  24 |    userId = res.id;
+  25 |    console.log(userId);
+  26 | })
+  27 | test("Update User",async({request})=>{
+  28 |    const response = await request.put("https://reqres.in/api/users/"+userId,
+  29 |         {
+  30 |             data:{"name":"sumit koley","job":"QA Engineer"},
+  31 |             headers:{"Accept":"application/json"}
+  32 |         }
+  33 |     );
+  34 |     console.log(await response.json());
+  35 |     expect(response.status()).toBe(200);
+  36 | })
+  37 |
+```

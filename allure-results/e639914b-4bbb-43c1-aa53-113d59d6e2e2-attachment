@@ -1,0 +1,46 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: visual Testing
+- Location: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\visualTesting.spec.js:2:1
+
+# Error details
+
+```
+Error: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/
+Call log:
+  - navigating to "https://www.google.com/", waiting until "load"
+
+    at F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\visualTesting.spec.js:4:16
+```
+
+# Page snapshot
+
+```yaml
+- heading "No internet" [level=1]
+- paragraph: "Try:"
+- list:
+  - listitem: Checking the network cables, modem, and router
+  - listitem: Reconnecting to Wi-Fi
+  - listitem:
+    - link "Running Windows Network Diagnostics"
+- text: ERR_INTERNET_DISCONNECTED
+- application "Dino game, press space to play"
+```
+
+# Test source
+
+```ts
+  1 | const{test,expect}=require('@playwright/test');
+  2 | test("visual Testing",async({page})=>{
+  3 |
+> 4 |     await page.goto("https://www.google.com/");
+    |                ^ Error: page.goto: net::ERR_INTERNET_DISCONNECTED at https://www.google.com/
+  5 |     expect(await page.screenshot()).toMatchSnapshot('landing.png');
+  6 | })
+```

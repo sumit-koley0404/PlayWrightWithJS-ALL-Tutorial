@@ -1,0 +1,173 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: keyBoard Actions
+- Location: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\Keyboardaction.spec.js:3:1
+
+# Error details
+
+```
+Error: page.goto: Test timeout of 30000ms exceeded.
+Call log:
+  - navigating to "https://gotranscript.com/text-compare", waiting until "load"
+
+    at F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\Keyboardaction.spec.js:4:16
+```
+
+# Page snapshot
+
+```yaml
+- banner:
+  - link "brand logo":
+    - img "brand logo"
+  - list:
+    - listitem:
+      - button "Services"
+    - listitem:
+      - button "Pricing"
+    - listitem:
+      - link ".edu Offer"
+    - listitem:
+      - button "For business"
+    - listitem:
+      - button "Company"
+    - listitem:
+      - button "Contact"
+  - button "EN"
+  - link "Log In"
+  - button "Place order"
+- heading "Free online text compare tool" [level=1]
+- text: This text comparison tool helps you to compare text between two text documents. It marks down text differences and returns a percentage of text similarity. A 100% percent means that the text is identical. To check text differences, enter the text and click the Compare button.
+- textbox "Paste one version of the text here."
+- textbox "Paste another version of the text here."
+- checkbox "Don't consider capitalization and punctuation as mistakes."
+- text: Don't consider capitalization and punctuation as mistakes.
+- button "Compare"
+- img "transcriptions tool image"
+- paragraph: Cheapest Way to boost seo
+- heading "Unlock Thousands of Keywords Instantly" [level=2]
+- paragraph: With GT Player. your video content can be transcribed using AI and shared on your website with just a few clicks-no development needed. Simply generate a shareable link and instantly unlock thousands of searchable keywords, boosting your SEO effortlessly and at minimal cost.
+- link "Learn more"
+- paragraph: Transcribe More, Pay Less
+- heading "Maximize Productivity with a Subscription for Only $35/Month" [level=2]
+- paragraph: Unlock massive savings with our subscription plan. Get 35 hours of accurate AI transcriptions every month at a fraction of the cost, saving 91.5% of regular AI expenses. Perfect for high-volume users who need fast, reliable transcriptions—boost productivity while keeping expenses low.
+- link "Upload Files Now & Subscribe"
+- list:
+  - listitem:
+    - paragraph: AI TRANSCRIPTION
+    - paragraph: PAY AS YOU GO
+    - paragraph: SUBSCRIPTION
+  - listitem:
+    - paragraph: Price per minute
+    - text: $0.20 $0.02
+  - listitem:
+    - paragraph: Discount on Human Transcriptions
+    - img "chek icon"
+    - text: 10%
+  - listitem:
+    - paragraph: Transcription Editor
+    - img "chek icon"
+    - img "chek icon"
+  - listitem:
+    - paragraph: AI Insights
+    - img "chek icon"
+    - img "chek icon"
+  - listitem:
+    - paragraph: SEO GT Player
+    - img "chek icon"
+    - img "chek icon"
+- img "icon"
+- text: Are you looking for an efficient way to compare two texts? A text compare tool is a perfect solution for anyone needing an effective and reliable differentiation. It allows users to quickly and accurately identify similarities or differences between passages. Are you a writer, coder, editor, or teacher? If so, you'll find our text compare services extremely valuable. It saves time and effort by automating the comparison process and providing a clear overview of any changes that need to be made.
+- img "icon"
+- text: GoTranscript's tool is useful for a variety of purposes, including plagiarism detection, code comparison, and document revision. Plagiarism is a serious issue in academic and professional writing. Using a text comparison tool can help ensure one's work is original and not copied from other sources. Another common use is document revision. When working on a collaborative document, it can be challenging to keep track of changes made by different authors.
+- img "translate"
+- text: What Is Text Compare? If you're a student or work in the publishing industry, you know how crucial it is to avoid plagiarism. At times, coming up with the same ideas and words as someone else is unavoidable. Therefore, it's always a good idea to perform text comparisons on our written work. What if we told you that there's a simple way to compare texts for differences quickly? A tool that works online is best, considering the amount of time we spend on the internet today. However, with so many so-called websites touting text-to-text comparison, how do you know which one will operate optimally?
+- img "translate"
+- text: Compare 2 Texts With GoTranscript's Free Tool Let's say you're working on two documents and would like to compare if the text is the same. Don't do things manually and waste your precious time! GoTranscript offers everyone a free tool that works beautifully. All you have to do is paste two sets of text, one on the left box and another on the right. After that, go ahead and click the Compare button. The tool will then mark the text differences and return a percentage of similarity. Texts that are identical will return 100%. You'll also see the number of changes as well as highlights indicating where these differences are throughout the two pieces. A red highlight shows removed words, while a green highlight implies added text. It's really that simple to compare two texts for differences. It's no wonder that this tool is gaining popularity among anyone who works with words. Try it out today! Get In Touch
+- link "+1 (831) 222-8398"
+- link "Contact us form"
+- text: GoTranscript Inc. 16192 Coastal Highway, Lewes Delaware 19958 United States 166 College Rd Harrow HA1 1BH United Kingdom
+- link "Compliancy Seal":
+  - img "Compliancy Seal"
+- link "Join us as a transcriber"
+- text: Orders & Discounts
+- link "Customer loyalty program"
+- link "Student discount"
+- link "Pricing calculator"
+- text: Tools
+- link "Mobile app"
+- link "Online voice recorder"
+- link "Subtitle converter"
+- link "US-to-UK converter"
+- link "Word counter"
+- link "Text compare"
+- link "API"
+- link "More tools"
+- text: Services
+- link "Transcription services"
+- link "Captions"
+- link "Translations"
+- link "Subtitling"
+- link "Locations"
+- text: About
+- link "Feedback"
+- link "Pricing"
+- link "Confidentiality agreement"
+- link "FAQs"
+- link "Careers"
+- text: For Transcriptionists
+- link "Work"
+- link "Affiliate"
+- link "Transcription editor"
+- link "Caption editor"
+- text: Special
+- link "Focus group transcription"
+- link "Legal transcription"
+- link "Medical transcription"
+- link "Academic transcription"
+- link "Research transcription"
+- link "Verbatim transcription"
+- link "Audio to text"
+- link "Video to text"
+- link "About us"
+- link "Blog"
+- link "Privacy"
+- link "Security"
+- link "Help center"
+- link "Downloads & Resources"
+- link "facebook":
+  - img "facebook"
+- link "linkedin":
+  - img "linkedin"
+- link "twitter":
+  - img "twitter"
+```
+
+# Test source
+
+```ts
+   1 | const{test,expect}=require('@playwright/test');
+   2 |
+   3 | test("keyBoard Actions",async({page})=>{
+>  4 |     await page.goto("https://gotranscript.com/text-compare");
+     |                ^ Error: page.goto: Test timeout of 30000ms exceeded.
+   5 |     const txt1 = page.locator("//textarea[@name='text1']");
+   6 |     const text2 = page.locator("//textarea[@name='text2']");
+   7 |     //write on the txt1 
+   8 |     await txt1.fill("This is Automation testing");
+   9 |     //Press Control + A to select all the text from txt1 field
+  10 |     await page.keyboard.press("Control+A");
+  11 |     //Press Control + C to copy the Alltext
+  12 |     await page.keyboard.press("Control+C");
+  13 |     //Press TAB key to switch to the txt2 from txt1
+  14 |     await page.keyboard.down("TAB");
+  15 |     //Paste all selected text to txt2 
+  16 |     await text2.keyboard.press("Control+V");
+  17 |     await page.waitForTimeout(4000); 
+  18 | })
+```

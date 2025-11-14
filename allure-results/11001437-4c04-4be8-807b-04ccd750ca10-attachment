@@ -1,0 +1,81 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: visual Testing
+- Location: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\visualTesting.spec.js:2:1
+
+# Error details
+
+```
+Error: expect(Buffer).toMatchSnapshot(expected)
+
+  8872 pixels (ratio 0.01 of all image pixels) are different.
+
+Expected: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\visualTesting.spec.js-snapshots\landing-chromium-win32.png
+Received: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\test-results\visualTesting-visual-Testing-chromium\landing-actual.png
+    Diff: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\test-results\visualTesting-visual-Testing-chromium\landing-diff.png
+
+    at F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\visualTesting.spec.js:5:37
+```
+
+# Page snapshot
+
+```yaml
+- navigation:
+  - link "About"
+  - link "Store"
+  - link "Gmail"
+  - link "Search for Images": Images
+  - button "Google apps":
+    - img
+  - link "Sign in"
+- img
+- search:
+  - img
+  - combobox "Search"
+  - button "Search by voice":
+    - img
+  - button "Search by image":
+    - img
+  - button "Google Search"
+  - button "I'm Feeling Lucky"
+- text: "Google offered in:"
+- link "हिन्दी"
+- link "বাংলা"
+- link "తెలుగు"
+- link "मराठी"
+- link "தமிழ்"
+- link "ગુજરાતી"
+- link "ಕನ್ನಡ"
+- link "മലയാളം"
+- link "ਪੰਜਾਬੀ"
+- contentinfo:
+  - text: India
+  - link "Advertising"
+  - link "Business"
+  - link "How Search works"
+  - link "Privacy"
+  - link "Terms"
+  - button "Settings"
+- dialog "New! Gemini just got even better with our 2.5 model":
+  - text: New! Gemini just got even better with our 2.5 model Tackle even the most complex tasks, at no cost
+  - button "No thanks"
+  - button "Try now"
+```
+
+# Test source
+
+```ts
+  1 | const{test,expect}=require('@playwright/test');
+  2 | test("visual Testing",async({page})=>{
+  3 |
+  4 |     await page.goto("https://www.google.com/");
+> 5 |     expect(await page.screenshot()).toMatchSnapshot('landing.png');
+    |                                     ^ Error: expect(Buffer).toMatchSnapshot(expected)
+  6 | })
+```

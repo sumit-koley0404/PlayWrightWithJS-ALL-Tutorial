@@ -1,0 +1,67 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Drag and Drop Approch - 2
+- Location: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\DragAndDrop.spec.js:20:1
+
+# Error details
+
+```
+Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.dhtmlgoodies.com/scripts/drag-drop-custom/demo-drag-drop-3.html
+Call log:
+  - navigating to "http://www.dhtmlgoodies.com/scripts/drag-drop-custom/demo-drag-drop-3.html", waiting until "load"
+
+    at F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\DragAndDrop.spec.js:21:16
+```
+
+# Page snapshot
+
+```yaml
+- heading "This site can’t be reached" [level=1]
+- paragraph: Check if there is a typo in www.dhtmlgoodies.com.
+- paragraph
+- list:
+  - listitem:
+    - text: If spelling is correct,
+    - link "try running Windows Network Diagnostics"
+    - text: .
+- text: DNS_PROBE_FINISHED_NXDOMAIN
+- button "Reload"
+```
+
+# Test source
+
+```ts
+   1 | const{test,expect}=require('@playwright/test');
+   2 |
+   3 | test("Drag and Drop Approch -1",async({page})=>{
+   4 |
+   5 |     await page.goto("http://www.dhtmlgoodies.com/scripts/drag-drop-custom/demo-drag-drop-3.html");
+   6 |     const rome = page.locator("//div[@id='box6']");
+   7 |     const italy = page.locator("//div[@id='box106']");
+   8 |
+   9 |     await rome.hover();
+  10 |     await page.mouse.down();
+  11 |
+  12 |     await italy.hover();
+  13 |     await page.mouse.up();
+  14 |
+  15 |     await page.waitForTimeout(4000);
+  16 |
+  17 |
+  18 | })
+  19 |
+  20 | test("Drag and Drop Approch - 2",async({page})=>{
+> 21 |     await page.goto("http://www.dhtmlgoodies.com/scripts/drag-drop-custom/demo-drag-drop-3.html");
+     |                ^ Error: page.goto: net::ERR_NAME_NOT_RESOLVED at http://www.dhtmlgoodies.com/scripts/drag-drop-custom/demo-drag-drop-3.html
+  22 |     const rome = page.locator("//div[@id='box6']");
+  23 |     const italy = page.locator("//div[@id='box106']");
+  24 |     await rome.dragTo(italy);
+  25 |     await page.waitForTimeout(4000);
+  26 | })   
+```

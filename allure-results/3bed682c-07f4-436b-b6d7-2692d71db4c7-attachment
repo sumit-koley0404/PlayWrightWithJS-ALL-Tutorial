@@ -1,0 +1,51 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Mouse Hover Action
+- Location: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\Mousehover.spec.js:2:1
+
+# Error details
+
+```
+Error: locator.hover: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('//a[text()=\'Desktops\']')
+
+    at F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\Mousehover.spec.js:7:20
+```
+
+# Page snapshot
+
+```yaml
+- main:
+  - heading "demo.opencart.com" [level=1]
+  - paragraph: Verifying you are human. This may take a few seconds.
+  - text: demo.opencart.com needs to review the security of your connection before proceeding.
+- contentinfo:
+  - text: "Ray ID:"
+  - code: 935292ff5a14ff63
+  - text: Performance & security by
+  - link "Cloudflare"
+```
+
+# Test source
+
+```ts
+   1 | const{test,expect} = require("@playwright/test");
+   2 | test("Mouse Hover Action",async({page})=>{
+   3 |     await page.goto("https://demo.opencart.com/");
+   4 |     await page.waitForTimeout(6000);
+   5 |     const desktops = page.locator("//a[text()='Desktops']");
+   6 |     const mac1 = page.locator("//a[text()='Mac (1)']");
+>  7 |     await desktops.hover();
+     |                    ^ Error: locator.hover: Test timeout of 30000ms exceeded.
+   8 |     await page.waitForTimeout(3000);
+   9 |     await mac1.hover();
+  10 |     await page.waitForTimeout(3000);
+  11 | })
+```

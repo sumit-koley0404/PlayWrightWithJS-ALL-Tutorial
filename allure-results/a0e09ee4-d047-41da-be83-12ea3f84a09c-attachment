@@ -1,0 +1,485 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: Static Web Table
+- Location: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\WebTable.spec.js:14:6
+
+# Error details
+
+```
+Error: locator.innerText: Test timeout of 30000ms exceeded.
+Call log:
+  - waiting for locator('//table[@name=\'BookTable\']//tr[1]//td[2]')
+
+    at F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\WebTable.spec.js:29:87
+```
+
+# Page snapshot
+
+```yaml
+- banner:
+  - heading "Automation Testing Practice" [level=1]
+  - paragraph: For Selenium, Cypress & Playwright
+- list:
+  - listitem:
+    - link "Home"
+  - listitem:
+    - link "Udemy Courses"
+  - listitem:
+    - link "Online Trainings"
+  - listitem:
+    - link "Blog"
+  - listitem:
+    - link "PlaywrightPractice"
+- heading "GUI Elements" [level=3]:
+  - link "GUI Elements"
+- text: "Name:"
+- textbox "Enter Name"
+- text: "Email:"
+- textbox "Enter EMail"
+- text: "Phone:"
+- textbox "Enter Phone"
+- text: "Address:"
+- textbox "Address:"
+- text: "Gender:"
+- radio "Male"
+- text: Male
+- radio "Female"
+- text: "Female Days:"
+- checkbox "Sunday"
+- text: Sunday
+- checkbox "Monday"
+- text: Monday
+- checkbox "Tuesday"
+- text: Tuesday
+- checkbox "Wednesday"
+- text: Wednesday
+- checkbox "Thursday"
+- text: Thursday
+- checkbox "Friday"
+- text: Friday
+- checkbox "Saturday"
+- text: "Saturday Country:"
+- combobox "Country:":
+  - option "United States" [selected]
+  - option "Canada"
+  - option "United Kingdom"
+  - option "Germany"
+  - option "France"
+  - option "Australia"
+  - option "Japan"
+  - option "China"
+  - option "Brazil"
+  - option "India"
+- text: "Colors:"
+- listbox "Colors:":
+  - option "Red"
+  - option "Blue"
+  - option "Green"
+  - option "Yellow"
+  - option "Red"
+  - option "White"
+  - option "Green"
+- text: "Sorted List:"
+- listbox "Sorted List:":
+  - option "Cat"
+  - option "Cheetah"
+  - option "Deer"
+  - option "Dog"
+  - option "Elephant"
+  - option "Fox"
+  - option "Giraffe"
+  - option "Lion"
+  - option "Rabbit"
+  - option "Zebra"
+- paragraph:
+  - text: "Date Picker 1 (mm/dd/yyyy):"
+  - textbox
+- paragraph:
+  - text: "Date Picker 2 (dd/mm/yyyy) :"
+  - textbox
+- text: "Date Picker 3: (Select a Date Range)"
+- textbox
+- text: to
+- textbox
+- button "Submit"
+- link "Home"
+- text: "Subscribe to:"
+- link "Posts (Atom)"
+- heading "Upload Files" [level=2]
+- textbox
+- button "Upload Single File"
+- paragraph
+- textbox
+- button "Upload Multiple Files"
+- paragraph
+- heading "Static Web Table" [level=2]
+- table:
+  - rowgroup:
+    - row "BookName Author Subject Price":
+      - cell "BookName"
+      - cell "Author"
+      - cell "Subject"
+      - cell "Price"
+    - row "Learn Selenium Amit Selenium 300":
+      - cell "Learn Selenium"
+      - cell "Amit"
+      - cell "Selenium"
+      - cell "300"
+    - row "Learn Java Mukesh Java 500":
+      - cell "Learn Java"
+      - cell "Mukesh"
+      - cell "Java"
+      - cell "500"
+    - row "Learn JS Animesh Javascript 300":
+      - cell "Learn JS"
+      - cell "Animesh"
+      - cell "Javascript"
+      - cell "300"
+    - row "Master In Selenium Mukesh Selenium 3000":
+      - cell "Master In Selenium"
+      - cell "Mukesh"
+      - cell "Selenium"
+      - cell "3000"
+    - row "Master In Java Amod JAVA 2000":
+      - cell "Master In Java"
+      - cell "Amod"
+      - cell "JAVA"
+      - cell "2000"
+    - row "Master In JS Amit Javascript 1000":
+      - cell "Master In JS"
+      - cell "Amit"
+      - cell "Javascript"
+      - cell "1000"
+- heading "Dynamic Web Table" [level=2]
+- table:
+  - rowgroup:
+    - row "Name CPU (%) Network (Mbps) Memory (MB) Disk (MB/s)":
+      - cell "Name"
+      - cell "CPU (%)"
+      - cell "Network (Mbps)"
+      - cell "Memory (MB)"
+      - cell "Disk (MB/s)"
+  - rowgroup:
+    - row "Internet Explorer 0.9% 7.5 Mbps 94.3 MB 0.18 MB/s":
+      - cell "Internet Explorer"
+      - cell "0.9%"
+      - cell "7.5 Mbps"
+      - cell "94.3 MB"
+      - cell "0.18 MB/s"
+    - row "Chrome 8.3% 1.7 Mbps 33.7 MB 0.53 MB/s":
+      - cell "Chrome"
+      - cell "8.3%"
+      - cell "1.7 Mbps"
+      - cell "33.7 MB"
+      - cell "0.53 MB/s"
+    - row "System 4.0% 4.3 Mbps 48.3 MB 0.63 MB/s":
+      - cell "System"
+      - cell "4.0%"
+      - cell "4.3 Mbps"
+      - cell "48.3 MB"
+      - cell "0.63 MB/s"
+    - row "Firefox 6.4% 5.4 Mbps 87.1 MB 0.90 MB/s":
+      - cell "Firefox"
+      - cell "6.4%"
+      - cell "5.4 Mbps"
+      - cell "87.1 MB"
+      - cell "0.90 MB/s"
+- paragraph:
+  - text: "CPU load of Chrome process:"
+  - strong: 8.3%
+- paragraph:
+  - text: "Memory Size of Firefox process:"
+  - strong: 87.1 MB
+- paragraph:
+  - text: "Network speed of Chrome process:"
+  - strong: 1.7 Mbps
+- paragraph:
+  - text: "Disk space of Firefox process:"
+  - strong: 0.90 MB/s
+- heading "Pagination Web Table" [level=2]
+- table:
+  - rowgroup:
+    - row "ID Name Price Select":
+      - cell "ID"
+      - cell "Name"
+      - cell "Price"
+      - cell "Select"
+  - rowgroup:
+    - row "1 Smartphone $10.99":
+      - cell "1"
+      - cell "Smartphone"
+      - cell "$10.99"
+      - cell:
+        - checkbox
+    - row "2 Laptop $19.99":
+      - cell "2"
+      - cell "Laptop"
+      - cell "$19.99"
+      - cell:
+        - checkbox
+    - row "3 Tablet $5.99":
+      - cell "3"
+      - cell "Tablet"
+      - cell "$5.99"
+      - cell:
+        - checkbox
+    - row "4 Smartwatch $7.99":
+      - cell "4"
+      - cell "Smartwatch"
+      - cell "$7.99"
+      - cell:
+        - checkbox
+    - row "5 Wireless Earbuds $8.99":
+      - cell "5"
+      - cell "Wireless Earbuds"
+      - cell "$8.99"
+      - cell:
+        - checkbox
+- list:
+  - listitem:
+    - link "1"
+  - listitem:
+    - link "2"
+  - listitem:
+    - link "3"
+  - listitem:
+    - link "4"
+- complementary
+- complementary:
+  - heading "Tabs" [level=2]
+  - link:
+    - img
+  - textbox
+  - button "Submit"
+  - heading "Dynamic Button" [level=2]
+  - button "START"
+  - heading "Alerts & Popups" [level=2]
+  - button "Simple Alert"
+  - button "Confirmation Alert"
+  - button "Prompt Alert"
+  - paragraph
+  - button "New Tab"
+  - button "Popup Windows"
+  - heading "Mouse Hover" [level=2]
+  - paragraph: Move the mouse over the button to open the dropdown menu.
+  - button "Point Me"
+  - heading "Double Click" [level=2]
+  - text: "Field1:"
+  - textbox: Hello World!
+  - text: "Field2:"
+  - textbox
+  - button "Copy Text"
+  - paragraph: Double click on button, the text from Field1 will be copied into Field2.
+  - heading "Drag and Drop" [level=2]
+  - paragraph: Drag me to my target
+  - paragraph: Drop here
+  - heading "Slider" [level=2]
+  - paragraph:
+    - text: "Price range:"
+    - textbox "Price range:": $75 - $300
+  - heading "SVG Elements" [level=2]
+  - img
+  - img
+  - img
+  - heading "Scrolling DropDown" [level=2]
+  - textbox "Select an item"
+  - heading "Labels And Links" [level=2]
+  - heading "Mobile Labels" [level=4]
+  - text: Samsung Real Me Moto
+  - heading "Laptop Links" [level=4]
+  - link "Apple"
+  - link "Lenovo"
+  - link "Dell"
+  - heading "Broken Links" [level=4]
+  - link "Errorcode 400"
+  - link "Errorcode 401"
+  - link "Errorcode 403"
+  - link "Errorcode 404"
+  - link "Errorcode 408"
+  - link "Errorcode 500"
+  - link "Errorcode 502"
+  - link "Errorcode 503"
+  - heading "Visitors" [level=2]
+  - img "A chart."
+  - table:
+    - rowgroup:
+      - row:
+        - cell
+        - cell
+    - rowgroup:
+      - row "0 80":
+        - cell "0"
+        - cell "80"
+      - row "1 87":
+        - cell "1"
+        - cell "87"
+      - row "2 77":
+        - cell "2"
+        - cell "77"
+      - row "3 65":
+        - cell "3"
+        - cell "65"
+      - row "4 52":
+        - cell "4"
+        - cell "52"
+      - row "5 49":
+        - cell "5"
+        - cell "49"
+      - row "6 85":
+        - cell "6"
+        - cell "85"
+      - row "7 82":
+        - cell "7"
+        - cell "82"
+      - row "8 74":
+        - cell "8"
+        - cell "74"
+      - row "9 71":
+        - cell "9"
+        - cell "71"
+      - row "10 71":
+        - cell "10"
+        - cell "71"
+      - row "11 45":
+        - cell "11"
+        - cell "45"
+      - row "12 40":
+        - cell "12"
+        - cell "40"
+      - row "13 82":
+        - cell "13"
+        - cell "82"
+      - row "14 83":
+        - cell "14"
+        - cell "83"
+      - row "15 66":
+        - cell "15"
+        - cell "66"
+      - row "16 65":
+        - cell "16"
+        - cell "65"
+      - row "17 84":
+        - cell "17"
+        - cell "84"
+      - row "18 63":
+        - cell "18"
+        - cell "63"
+      - row "19 55":
+        - cell "19"
+        - cell "55"
+      - row "20 91":
+        - cell "20"
+        - cell "91"
+      - row "21 100":
+        - cell "21"
+        - cell "100"
+      - row "22 87":
+        - cell "22"
+        - cell "87"
+      - row "23 83":
+        - cell "23"
+        - cell "83"
+      - row "24 82":
+        - cell "24"
+        - cell "82"
+      - row "25 65":
+        - cell "25"
+        - cell "65"
+      - row "26 67":
+        - cell "26"
+        - cell "67"
+      - row "27 96":
+        - cell "27"
+        - cell "96"
+      - row "28 83":
+        - cell "28"
+        - cell "83"
+      - row "29 15":
+        - cell "29"
+        - cell "15"
+  - text: 3,595,438
+- contentinfo:
+  - table:
+    - rowgroup:
+      - row "Form Section 1 This is a paragraph in Section 1. Submit Section 2 This is a paragraph in Section 2. Submit Section 3 This is a paragraph in Section 3. Submit Footer Links Home Hidden Elements & AJAX Download Files ShadowDOM Mobiles Laptops Blog Youtube":
+        - cell "Form Section 1 This is a paragraph in Section 1. Submit Section 2 This is a paragraph in Section 2. Submit Section 3 This is a paragraph in Section 3. Submit Footer Links Home Hidden Elements & AJAX Download Files":
+          - heading "Form" [level=2]
+          - heading "Section 1" [level=4]
+          - paragraph: This is a paragraph in Section 1.
+          - textbox
+          - button "Submit"
+          - heading "Section 2" [level=4]
+          - paragraph: This is a paragraph in Section 2.
+          - textbox
+          - button "Submit"
+          - heading "Section 3" [level=4]
+          - paragraph: This is a paragraph in Section 3.
+          - textbox
+          - button "Submit"
+          - heading "Footer Links" [level=2]
+          - list:
+            - listitem:
+              - link "Home"
+            - listitem:
+              - link "Hidden Elements & AJAX"
+            - listitem:
+              - link "Download Files"
+        - cell "ShadowDOM Mobiles Laptops Blog Youtube":
+          - heading "ShadowDOM" [level=2]
+          - text: Mobiles Laptops
+          - link "Blog"
+          - textbox
+          - checkbox
+          - textbox
+          - link "Youtube"
+  - text: Theme images by
+  - link "merrymoonmary"
+  - text: . Powered by
+  - link "Blogger"
+  - text: .
+```
+
+# Test source
+
+```ts
+   1 | const{test,expect}=require('@playwright/test');
+   2 |
+   3 | test('Dynamic Web Table',async({page})=>{
+   4 |     await page.goto("https://testautomationpractice.blogspot.com/");
+   5 |     const table = page.locator("//table[@id='productTable']");
+   6 |     const columns = table.locator("thead tr th");
+   7 |     const rows = table.locator("tbody tr");
+   8 |     console.log("columns count:"+await columns.count());
+   9 |     expect(await columns.count()).toBe(4);
+  10 |     console.log("rows count:"+await rows.count());
+  11 |     expect(await rows.count()).toBe(5);
+  12 | })
+  13 |
+  14 | test.only('Static Web Table',async({page})=>{
+  15 |
+  16 |     await page.goto("https://testautomationpractice.blogspot.com/");
+  17 |     const table = page.locator("//table[@id='productTable']");
+  18 |     const columns = table.locator("thead tr th");
+  19 |     const rows = table.locator("tbody tr");
+  20 |     const columnsCount =await columns.count();
+  21 |     const rowsCount = await rows.count();
+  22 |   /*  const value = page.locator("//table[@name='BookTable']//tr[5]//td[1]");
+  23 |     console.log("value of 5th row and 1st column is:"+await value.innerText());
+  24 |     expect(await value.innerText()).toBe("Master In Selenium");*/
+  25 |
+  26 |     for(let c = 2;c<=columnsCount;c++){
+  27 |         for(let r = 1;r<=rowsCount;r++){
+  28 |             const cellValue = page.locator("//table[@name='BookTable']//tr["+r+"]//td["+c+"]");
+> 29 |             console.log("value of "+r+"th row and "+c+"th column is:"+await cellValue.innerText());
+     |                                                                                       ^ Error: locator.innerText: Test timeout of 30000ms exceeded.
+  30 |         }
+  31 |     }
+  32 | })
+  33 |
+```

@@ -1,0 +1,93 @@
+# Instructions
+
+- Following Playwright test failed.
+- Explain why, be concise, respect Playwright best practices.
+- Provide a snippet of code with the fix, if possible.
+
+# Test info
+
+- Name: visual Testing
+- Location: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\visualTesting.spec.js:2:1
+
+# Error details
+
+```
+Error: expect(Buffer).toMatchSnapshot(expected)
+
+  20013 pixels (ratio 0.03 of all image pixels) are different.
+
+Expected: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\visualTesting.spec.js-snapshots\landing-chromium-win32.png
+Received: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\test-results\visualTesting-visual-Testing-chromium\landing-actual.png
+    Diff: F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\test-results\visualTesting-visual-Testing-chromium\landing-diff.png
+
+    at F:\PlayWright\PlayWrightWithJS-ALL-Tutorial\tests\visualTesting.spec.js:5:37
+```
+
+# Page snapshot
+
+```yaml
+- heading "JavaScript Online Compiler" [level=1]:
+  - link "JavaScript Online Compiler":
+    - img
+    - text: JavaScript Online Compiler
+- link "Programiz PRO ❯"
+- link "Online Python Compiler":
+  - img
+- link "Online R Compiler":
+  - img
+- link "Online SQL Editor":
+  - img
+- link "Online HTML/CSS Editor":
+  - img
+- link "Online Java Compiler":
+  - img
+- link "Online C Compiler":
+  - img
+- link "Online C++ Compiler":
+  - img
+- link "Online C# Compiler":
+  - img
+- link "Online JavaScript Compiler (Editor)":
+  - img
+- link "Online Typescript Compiler (Editor)":
+  - img
+- link "Online Scala Compiler (Editor)":
+  - img
+- link "Online Dart Compiler (Editor)":
+  - img
+- link "Online Ruby Compiler (Editor)":
+  - img
+- link "Online Golang Compiler":
+  - img
+- link "Online PHP Compiler":
+  - img
+- link "Online Swift Compiler":
+  - img
+- link "Online Rust Compiler":
+  - img
+- text: main.js
+- button "Enter Fullscreen":
+  - img
+- button "Toggle dark mode":
+  - img
+- button "Share":
+  - img
+  - text: Share
+- button "Run"
+- textbox "Cursor at row 1"
+- text: // Online Javascript Editor for free // Write, Edit and Run your Javascript code using JS Online Compiler console.log("Try programiz.pro"); Output
+- button "Clear"
+- textbox "Cursor at row 1"
+```
+
+# Test source
+
+```ts
+  1 | const{test,expect}=require('@playwright/test');
+  2 | test("visual Testing",async({page})=>{
+  3 |
+  4 |     await page.goto("https://www.programiz.com/javascript/online-compiler/");
+> 5 |     expect(await page.screenshot()).toMatchSnapshot('landing.png');
+    |                                     ^ Error: expect(Buffer).toMatchSnapshot(expected)
+  6 | })
+```
